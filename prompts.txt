@@ -5,7 +5,7 @@
 #
 # Optional: change the version number below to give EVERYONE a fresh sheet
 # next time they open the page (e.g. for a new event).
-# version: 1
+# version: 2
 
 Shyrax Slays
 Crew members fight each other
