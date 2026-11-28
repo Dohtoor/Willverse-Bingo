@@ -6,19 +6,20 @@ import { SIZE, CENTER } from "./config.js";
 import { winningCells, progressText } from "./sheet.js";
 import { tokenBreakPoints } from "./hyphenate.js";
 
-export async function savePicture(sheet) {
-  const canvas = drawSheet(sheet);
+// bingo: { id, title } of the bingo the sheet belongs to
+export async function savePicture(sheet, bingo) {
+  const canvas = drawSheet(sheet, bingo.title);
   const blob = await new Promise(res => canvas.toBlob(res, "image/png"));
   if (!blob) throw new Error("Could not create the picture");
 
   const stamp = new Date().toISOString().slice(0, 10);
-  const filename = `commander-bingo-${stamp}.png`;
+  const filename = `${bingo.id}-bingo-${stamp}.png`;
   const file = new File([blob], filename, { type: "image/png" });
 
   const isPhone = matchMedia("(pointer: coarse)").matches;
   if (isPhone && navigator.canShare && navigator.canShare({ files: [file] })) {
     try {
-      await navigator.share({ files: [file], title: "My Commander Bingo sheet" });
+      await navigator.share({ files: [file], title: `My ${bingo.title} Bingo sheet` });
       return;
     } catch (err) {
       if (err && err.name === "AbortError") return; // user closed the share sheet
@@ -28,7 +29,7 @@ export async function savePicture(sheet) {
   downloadBlob(blob, filename);
 }
 
-function drawSheet(sheet) {
+function drawSheet(sheet, title) {
   // Read colours from the CSS variables, so the picture matches the current theme
   const css = getComputedStyle(document.documentElement);
   const v = name => css.getPropertyValue(name).trim();
@@ -52,12 +53,19 @@ function drawSheet(sheet) {
   ctx.fillStyle = c.bg;
   ctx.fillRect(0, 0, W, H);
 
-  // Title: big "THE COMMANDER" above a small BIN + GO (GO in the accent colour)
+  // Title: the bingo's name, big, above a small BIN + GO (GO in the accent colour).
+  // Long names shrink so they stay within the picture.
   ctx.textBaseline = "alphabetic";
-  ctx.font = `900 80px ${family}`;
   ctx.fillStyle = c.ink;
   if ("letterSpacing" in ctx) ctx.letterSpacing = "3px";
-  ctx.fillText("THE COMMANDER", pad, 130);
+  const bigTitle = title.toUpperCase();
+  let titleSize = 80;
+  ctx.font = `900 ${titleSize}px ${family}`;
+  while (titleSize > 36 && ctx.measureText(bigTitle).width > W - pad * 2) {
+    titleSize -= 2;
+    ctx.font = `900 ${titleSize}px ${family}`;
+  }
+  ctx.fillText(bigTitle, pad, 130, W - pad * 2);
   ctx.font = `900 36px ${family}`;
   if ("letterSpacing" in ctx) ctx.letterSpacing = "5px";
   ctx.fillStyle = c.muted;

@@ -1,0 +1,7 @@
+# Bingos shown in the menu, in this order.
+# One file name per line; each file lives in the bingos/ folder.
+# The file name (without .txt) is the bingo's link: e.g. index.html#commander
+# Lines starting with # are comments; blank lines are ignored.
+
+commander.txt
+testing.txt
