@@ -1,0 +1,38 @@
+# Placeholder bingo for testing the menu. Replace these with real prompts.
+# Same format as commander.txt: the first prompt is the centre square,
+# and you need at least 25 prompts.
+#
+# title: Testing
+# version: 1
+
+FREE
+Placeholder prompt 1
+Placeholder prompt 2
+Placeholder prompt 3
+Placeholder prompt 4
+Placeholder prompt 5
+Placeholder prompt 6
+Placeholder prompt 7
+Placeholder prompt 8
+Placeholder prompt 9
+Placeholder prompt 10
+Placeholder prompt 11
+Placeholder prompt 12
+Placeholder prompt 13
+Placeholder prompt 14
+Placeholder prompt 15
+Placeholder prompt 16
+Placeholder prompt 17
+Placeholder prompt 18
+Placeholder prompt 19
+Placeholder prompt 20
+Placeholder prompt 21
+Placeholder prompt 22
+Placeholder prompt 23
+Placeholder prompt 24
+Placeholder prompt 25
+Placeholder prompt 26
+Placeholder prompt 27
+Placeholder prompt 28
+Placeholder prompt 29
+Placeholder prompt 30

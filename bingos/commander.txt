@@ -3,8 +3,11 @@
 # The FIRST prompt is always the centre square on every sheet.
 # You need at least 25 prompts: the centre one plus 24 more.
 #
+# The title is shown in the header, the menu and the saved picture.
+# title: The Commander
+#
 # Optional: change the version number below to give EVERYONE a fresh sheet
-# next time they open the page (e.g. for a new event).
+# of THIS bingo next time they open it (e.g. for a new event).
 # version: 2
 
 Shyrax Slays
