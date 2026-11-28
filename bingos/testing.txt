@@ -3,7 +3,7 @@
 # and you need at least 25 prompts.
 #
 # title: Testing
-# version: 1
+# version: 2
 
 FREE
 Placeholder prompt 1
