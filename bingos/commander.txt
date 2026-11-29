@@ -10,7 +10,7 @@
 # of THIS bingo next time they open it (e.g. for a new event).
 # version: 4
 
-Shyrax Slays (FREE SPACE)
+Shyrax Slays
 Crew members fight each other
 Lemon’s revenge
 Funeral
