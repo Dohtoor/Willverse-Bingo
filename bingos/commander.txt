@@ -8,9 +8,9 @@
 #
 # Optional: change the version number below to give EVERYONE a fresh sheet
 # of THIS bingo next time they open it (e.g. for a new event).
-# version: 3
+# version: 4
 
-Shyrax Slays
+Shyrax Slays (FREE SPACE)
 Crew members fight each other
 Lemon’s revenge
 Funeral
@@ -34,9 +34,7 @@ Varic gets no sleep
 Cursed bunnies
 Someone seeking praise from Shyrax
 Power of friendship
-Lightcaster doesn’t work
 Shyrax’s kids do something
-Varic’s students contribute meaningfully
 Varic gets blindsided again
 Cursed Lightcaster
 Horizon is the voice of reason
