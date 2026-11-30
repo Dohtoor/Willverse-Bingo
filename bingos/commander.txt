@@ -8,7 +8,7 @@
 #
 # Optional: change the version number below to give EVERYONE a fresh sheet
 # of THIS bingo next time they open it (e.g. for a new event).
-# version: 4.1
+# version: 4.2
 
 Shyrax Slays
 Crew members fight each other
@@ -23,7 +23,7 @@ Starhammer
 Time(line) shenanigans
 Benri dies (again)
 Aura farming
-Clone
+Clones
 Varic reverses his Curse Magic
 Benri sucks even harder, somehow
 Somehow, Solstice returns
